@@ -1,0 +1,21 @@
+name: Security Scans
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+permissions:
+  contents: read
+  security-events: write
+  actions: read
+
+jobs:
+  semgrep:
+    uses: ci-cd-guru-s/security_workflow/.github/workflows/semgrep.yml@main
+    secrets: inherit
+
+  gitleaks:
+    uses: ci-cd-guru-s/security_workflow/.github/workflows/gitleaks.yml@main
+    secrets: inherit
