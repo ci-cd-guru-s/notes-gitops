@@ -21,7 +21,7 @@ spec:
         - name: ghcr-pull
       containers:
         - name: frontend
-          image: ghcr.io/ci-cd-guru-s/notes-frontend@sha256:bede6598c06ecbe8e4369f9fd145e2c648e34e3045119aaefce3c01a726b98e6
+          image: ghcr.io/ci-cd-guru-s/notes-frontend@sha256:88d95311514619a939d204df526a3b1e038b2e81ad38be7f12acf1229eaded7e
           ports:
             - name: http
               containerPort: 80
