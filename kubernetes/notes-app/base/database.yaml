@@ -34,7 +34,7 @@ spec:
         - name: ghcr-pull
       containers:
         - name: mysql
-          image: ghcr.io/ci-cd-guru-s/notes-database@sha256:7944ae4ce2f35fe23b7da36de43877ace350e9709d2c375d1ea757ec16691af9
+          image: ghcr.io/ci-cd-guru-s/notes-database@sha256:96a7b1469d3eabd989ba3c734ee9272676d346c8bfa4458bdcc65c17a246a99f
           ports:
             - name: mysql
               containerPort: 3306
