@@ -21,7 +21,7 @@ spec:
         - name: ghcr-pull
       containers:
         - name: backend
-          image: ghcr.io/mujeebllc/notes-backend@sha256:7cd3e940b843b1018efa681924192fbc5dc12eba92348fade2acc7071c3e8a2d
+          image: ghcr.io/ci-cd-guru-s/notes-backend@sha256:045abfb7e409ebbac3876e62ff90e1aec76ddbe2def940fa636a47929f82a404
           ports:
             - name: http
               containerPort: 5000
